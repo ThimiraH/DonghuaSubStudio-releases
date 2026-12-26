@@ -1,5 +1,4 @@
-# DonghuaSubStudio-releases
-Windows app for extracting Donghua subtitles with OCR and Whisper, with SRT/ASS export.
+
 # Donghua Sub Studio
 
 A Windows app for extracting subtitles from Donghua videos.
